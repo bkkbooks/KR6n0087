@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0087/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛性論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1610.xml
+    old_id: T31n1610
+hash: sha256:6829a006fc01ca80448ef5ef26eaa7bfe112d5c56936c7fb8b95ed4c0976f4a9

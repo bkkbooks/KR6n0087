@@ -1,0 +1,274 @@
+canonical_identifier: bkk:krp/KR6n0087/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0087/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛性論
+  identifiers:
+    krp: KR6n0087
+    cbeta: T31n1610
+    cbeta_old_id: T31n1610
+    authorityid: CA0001091
+    json_key: T1610
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1610.xml
+    old_id: T31n1610
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0087_000-T.yaml, hash: 'sha256:6829a006fc01ca80448ef5ef26eaa7bfe112d5c56936c7fb8b95ed4c0976f4a9'}
+  - {seq: 1, filename: KR6n0087_001-T.yaml, hash: 'sha256:c5a578e6c5e8f9c138594a922888bee62ad2b51367803aaadfeb55b08488de87'}
+  - {seq: 2, filename: KR6n0087_002-T.yaml, hash: 'sha256:58979c4d252c4018c41ff9cafdb198be492aa493384a4fb97f451f036f66a38e'}
+  - {seq: 3, filename: KR6n0087_003-T.yaml, hash: 'sha256:6d16d0cdc35a0a9dd8571ab2b7a7535bcb87f0f1d5c15c6979fb87bba6390323'}
+  - {seq: 4, filename: KR6n0087_004-T.yaml, hash: 'sha256:17b949c4980101632898f968ccc32fc858d41887b6b4d9c45523705548106807'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0087_000-T.markers.yaml, hash: 'sha256:4c4362bafbcdd2c213b0f27ab1407db8e73afe659416a95d31d9bec4aeb52219'}
+  - {seq: 1, role: markers, filename: assets/KR6n0087_001-T.markers.yaml, hash: 'sha256:6e5e0d246b24703cac01909dd6362e252b8a05d6976d66fe05a81c022a6a67ad'}
+  - {seq: 2, role: markers, filename: assets/KR6n0087_002-T.markers.yaml, hash: 'sha256:77f718c0a368f59d9a59ad475d3bd3e990a526a753cc422be27293f41c5b8827'}
+  - {seq: 3, role: markers, filename: assets/KR6n0087_003-T.markers.yaml, hash: 'sha256:cba00ebe4a2fad6ea6be1b3413df06ee27e759480023c5a25359257fcfdffdaf'}
+  - {seq: 4, role: markers, filename: assets/KR6n0087_004-T.markers.yaml, hash: 'sha256:6ae836b7e14b8d386ec9651b7db4e7d4fa95678679c683d99640a69fbaf0acb3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0087_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 10135
+  label: 佛性論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0087_T_001-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 緣起分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0087_T_001-mulu-2
+    span:
+    - body
+    - 854
+    - 854
+  label: 2 破執分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0087_T_001-mulu-3
+    span:
+    - body
+    - 854
+    - 854
+  label: 1 破小乘執品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0087_T_001-mulu-4
+    span:
+    - body
+    - 2738
+    - 2738
+  label: 2 破外道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0087_T_001-mulu-5
+    span:
+    - body
+    - 9722
+    - 9722
+  label: 3 破大乘見品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9844
+  label: 佛性論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 3 顯體分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 三因品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-3
+    span:
+    - body
+    - 257
+    - 257
+  label: 2 三性品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-4
+    span:
+    - body
+    - 2551
+    - 2551
+  label: 3 如來藏品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-5
+    span:
+    - body
+    - 3152
+    - 3152
+  label: 4 辯相分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-6
+    span:
+    - body
+    - 3152
+    - 3152
+  label: 1 自體相品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-7
+    span:
+    - body
+    - 4504
+    - 4504
+  label: 2 明因品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-8
+    span:
+    - body
+    - 5898
+    - 5898
+  label: 3 顯果品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0087_T_002-mulu-9
+    span:
+    - body
+    - 8232
+    - 8232
+  label: 4 事能品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0087_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 8004
+  label: 佛性論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0087_T_003-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 5 總攝品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0087_T_003-mulu-2
+    span:
+    - body
+    - 7014
+    - 7014
+  label: 6 分別品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0087_T_003-mulu-3
+    span:
+    - body
+    - 7485
+    - 7485
+  label: 7 階位品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0087_T_003-mulu-4
+    span:
+    - body
+    - 7832
+    - 7832
+  label: 8 遍滿品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0087_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 9128
+  label: 佛性論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0087_T_004-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 9 無變異品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0087_T_004-mulu-2
+    span:
+    - body
+    - 7534
+    - 7534
+  label: 10 無差別品
+  type: mulu
+  level: 1
+hash: sha256:5bc56260608fbf434a3ff7865045458da49b2dd49964ff6a479b6d79b683d2f7
